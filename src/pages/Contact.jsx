@@ -3,7 +3,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import "./Contact.css";
 
-const DEMO_WHATSAPP = "923332443153";
+const DEMO_WHATSAPP = "923353230963";
 
 export default function Contact() {
   const [form, setForm] = useState({
@@ -190,7 +190,7 @@ export default function Contact() {
             </div>
 
             <button className="contact-submit" type="submit">
-              Continue to WhatsApp <span>↗</span>
+              Continue to WhatsApp
             </button>
 
             <p className="contact-privacy-note">
