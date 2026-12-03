@@ -165,8 +165,8 @@ a {
 .hero-photo > img {
   display: block;
   width: 100%;
-  height: 420px;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
   border-radius: 15px;
 }
 .photo-label {
@@ -960,24 +960,6 @@ body {
   margin-left: 47px;
 }
 
-.hero-photo {
-  width: 100%;
-  max-width: none;
-  min-height: 650px;
-  height: 75vh;
-  position: relative;
-  overflow: hidden;
-  border-radius: 0;
-}
-
-.hero-photo > img {
-  width: 100%;
-  height: 100%;
-  min-height: 650px;
-  object-fit: cover;
-  display: block;
-}
-
 .hero-photo .photo-label {
   position: absolute;
   left: 3%;
@@ -1003,26 +985,6 @@ body {
   overflow: visible;
 }
 
-.hero-photo {
-  grid-row: 1;
-  width: 100%;
-  max-width: none;
-  height: clamp(420px, 65vh, 680px);
-  min-height: 0;
-  margin: 0;
-  padding: 0;
-  border-radius: 0;
-  position: relative;
-  overflow: hidden;
-}
-
-.hero-photo > img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  object-fit: cover;
-}
 
 .hero-content {
   grid-row: 2;
@@ -1064,22 +1026,6 @@ body {
   color: white;
 }
 
-.hero-photo {
-  position: relative;
-  width: 100%;
-  height: 600px;
-  min-height: 600px;
-  overflow: hidden;
-  border-radius: 0 0 20px 20px;
-}
-
-.hero-photo > img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  object-position: center;
-}
 
 .hero-photo .photo-label {
   position: absolute;
@@ -1108,29 +1054,6 @@ body {
 .hero-photo .photo-label span {
   color: #ffffff;
   text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
-}
-
-.hero-photo {
-  position: relative;
-  display: block;
-  width: 100%;
-  max-width: none;
-  height: 560px;
-  min-height: 0;
-  margin: 0;
-  padding: 0;
-  overflow: hidden;
-  border-radius: 0;
-  background: #18382b;
-}
-
-.hero-photo > img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  object-fit: cover;
-  object-position: center;
 }
 
 .hero-photo .photo-label {
@@ -1162,32 +1085,11 @@ body {
 }
 
 @media (max-width: 600px) {
-  .hero-photo {
-    height: 360px;
-  }
-
   .hero-photo .photo-label {
     left: 20px;
     bottom: 20px;
     max-width: calc(100% - 40px);
   }
-}
-
-.hero-photo {
-  position: relative;
-  width: 100%;
-  height: 560px;
-  min-height: 0;
-  overflow: hidden;
-  background: #18382b;
-}
-
-.hero-photo > img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  object-position: center;
 }
 
 .hero-photo .photo-label {
@@ -1213,10 +1115,6 @@ body {
 }
 
 @media (max-width: 600px) {
-  .hero-photo {
-    height: 360px;
-  }
-
   .hero-photo .photo-label {
     left: 16px;
     bottom: 20px;
@@ -1741,14 +1639,72 @@ footer.footer .logo b {
     min-width: 0;
   }
 }
-/* Home Slider - White Background */
+/* Home Page Slider - consolidated sizing */
 .hero-photo {
-  background: #ffffff !important;
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 530px;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 0;
+  background: #ffffff;
 }
 
 .hero-photo > img {
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: contain !important;
+  object-fit: fill;
   object-position: center;
+}
+
+@media (max-width: 600px) {
+  .hero-photo {
+    height: 360px;
+  }
+}
+
+/* Footer WhatsApp Button */
+.floating-whatsapp {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 58px;
+  height: 58px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.floating-whatsapp img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.floating-whatsapp {
+  animation: whatsapp-ring 1.8s infinite;
+}
+@keyframes whatsapp-ring {
+  0% {
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2),
+                0 0 0 0 rgba(4, 150, 58, 0.55);
+  }
+
+  70% {
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2),
+                0 0 0 14px rgba(4, 150, 58, 0.5);
+  }
+
+  100% {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2),
+                0 0 0 0 rgba(4, 150, 58, 0.5);
+  }
 }

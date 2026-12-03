@@ -4,6 +4,7 @@ import { logout } from "./utils/auth";
 import API_BASE_URL from "./api";
 import "./App.css";
 import heroImage from "./assets/hero.png";
+import whatsappLogo from "./assets/whatsapp logo.png";
 
 import houseImage from "./assets/House.jpg";
 import apartmentImage from "./assets/apartment.jpg";
@@ -708,11 +709,12 @@ onSubmit={async (e) => {
       <b>Real Estate Consultant & Advisor</b>
     </p>
   </div>
+  
 
   <p className="footer-address">
     Suite D-3, Naveed Cottages Block-17 Gulistan-e-Johar, Karachi.
   </p>
-
+  
   <small>© 2026 Property Lab · Real Estate Website</small>
 </footer>
 

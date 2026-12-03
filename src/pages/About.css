@@ -331,17 +331,6 @@
 }
 
 
-/* About page picture slider */
-.about-slider {
-  position: relative;
-  display: flex;
-  align-items: center;
-  width: 100%;
-  min-height: 560px;
-  overflow: hidden;
-  background: #18382b;
-}
-
 .about-slide-image {
   position: absolute;
   inset: 0;
