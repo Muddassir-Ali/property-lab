@@ -13,6 +13,7 @@ import Register from './pages/Register.jsx'
 import Dashboard from './pages/Dashboard.jsx'
 import ProtectedRoute from './ProtectedRoute.jsx'
 import PaymentPlan from './pages/PaymentPlan'
+import PrivacyPolicy from './pages/PrivacyPolicy.jsx'
 import whatsappLogo from './assets/whatsapp logo.png'
 
 // Floating WhatsApp Button
@@ -46,7 +47,10 @@ createRoot(document.getElementById('root')).render(
           <Route path="/contact" element={<Contact />} />
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
-          <Route path="/payment-plan" element={<PaymentPlan />} />
+          <Route path="/payment-plan" element={<PaymentPlan/>} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+
+          
           <Route
             path="/dashboard"
             element={

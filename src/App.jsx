@@ -5,6 +5,7 @@ import API_BASE_URL from "./api";
 import "./App.css";
 import heroImage from "./assets/hero.png";
 import whatsappLogo from "./assets/whatsapp logo.png";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
 
 import houseImage from "./assets/House.jpg";
 import apartmentImage from "./assets/apartment.jpg";
@@ -692,8 +693,7 @@ onSubmit={async (e) => {
 )}
 
       </main>
-
-      
+    
 <footer className="footer">
   <div className="footer-brand">
     <a className="logo" href="#home">
@@ -716,6 +716,23 @@ onSubmit={async (e) => {
   </p>
   
   <small>© 2026 Property Lab · Real Estate Website</small>
+
+  <button
+  className="footer-back-top"
+  onClick={() =>
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    })
+  }
+>
+  Back to top ↑
+</button>
+
+<a className="footer-privacy-link" href="/privacy-policy">
+  Privacy Policy
+</a>
+
 </footer>
 
     </div>

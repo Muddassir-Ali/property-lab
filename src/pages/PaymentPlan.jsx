@@ -145,6 +145,22 @@ useEffect(() => {
         </p>
 
         <small>© 2026 Property Lab · Real Estate Website</small>
+          <button
+            className="footer-back-top"
+            onClick={() =>
+              window.scrollTo({
+                top: 0,
+              behavior: "smooth"
+    })
+  }
+>
+  Back to top ↑
+  </button>
+  
+  <a className="footer-privacy-link" href="/privacy-policy">
+  Privacy Policy
+  </a>
+
       </footer>
 
     </div>

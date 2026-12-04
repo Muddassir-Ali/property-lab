@@ -1708,3 +1708,139 @@ footer.footer .logo b {
                 0 0 0 0 rgba(4, 150, 58, 0.5);
   }
 }
+
+.footer {
+  position: relative;
+}
+
+.footer-back-top {
+  position: absolute;
+  right: 80px;
+  bottom: 5px;
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid transparent;
+  padding: 10px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.footer-back-top:hover {
+  background: transparent;
+  color: #ffffff;
+  border-color: transparent;
+}
+@media (max-width: 600px) {
+  .footer-back-top {
+    right: 15px;
+    bottom: 15px;
+    padding: 8px 12px;
+  }
+}
+
+/* PRIVACY POLICY NAVBAR */
+.about-navbar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 5%;
+  box-sizing: border-box;
+  background: #ffffff;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.about-navbar .logo {
+  text-decoration: none;
+  color: #222222;
+  flex-shrink: 0;
+}
+
+.about-nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+/* PRIVACY POLICY CONTENT */
+.privacy-policy-page {
+  width: 100%;
+  padding: 45px 20px;
+  box-sizing: border-box;
+  background: #f8f8f8;
+}
+
+.privacy-policy-container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 35px 40px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border-radius: 12px;
+}
+
+.privacy-policy-container h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.privacy-last-updated {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.privacy-policy-container section {
+  margin-bottom: 25px;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .about-navbar {
+    flex-direction: column;
+  }
+
+  .about-nav-links {
+    justify-content: center;
+  }
+
+  .privacy-policy-container {
+    padding: 25px 18px;
+  }
+}
+.footer {
+  position: relative;
+}
+
+.footer-privacy-link {
+  position: absolute;
+  right: 190px;
+  bottom: 17px;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.footer-privacy-link:hover {
+  text-decoration: underline;
+}
+.privacy-footer-address {
+  margin-left: 47px;
+  text-align: left;
+}
+
+.footer-home-link {
+  position: absolute;
+  right: 190px;
+  bottom: 18px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
