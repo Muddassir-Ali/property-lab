@@ -733,6 +733,10 @@ onSubmit={async (e) => {
   Privacy Policy
 </a>
 
+<a className="footer-terms-link" href="/terms-conditions">
+  Terms &amp; Conditions
+</a>
+
 </footer>
 
     </div>

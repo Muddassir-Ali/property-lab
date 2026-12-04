@@ -1827,6 +1827,15 @@ footer.footer .logo b {
   font-size: 15px;
 }
 
+.footer-terms-link {
+  position: absolute;
+  right: 300px;
+  bottom: 15px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
 .footer-privacy-link:hover {
   text-decoration: underline;
 }
