@@ -78,44 +78,68 @@ function handleSubmit(e) {
       </header>
 
       <main className="contact-main">
-        <section className="contact-info">
-          <span className="contact-eyebrow">GET IN TOUCH</span>
-          <h2>Your property journey starts here.</h2>
-          <p>
-            Tell us what you're looking for. Our inquiry form
-            will prepare a message for you to send through WhatsApp.
-          </p>
+<section className="contact-info">
+  <span className="contact-eyebrow">OUR PROPERTY AGENTS</span>
 
-          <div className="contact-info-item">
-            <span className="contact-info-icon">⌂</span>
-            <div>
-              <h3>Property Lab</h3>
-              <p>Find your next address in Pakistan.</p>
-            </div>
-          </div>
+  <h2>Connect with our team.</h2>
 
-          <div className="contact-info-item">
-            <span className="contact-info-icon">◷</span>
-            <div>
-              <h3>Property Inquiries</h3>
-              <p>Buying, selling, or general questions.</p>
-            </div>
-          </div>
+  <p>
+    Get in touch with our property agents for buying,
+    selling, and property-related inquiries.
+  </p>
 
-          <div className="contact-info-item">
-            <span className="contact-info-icon">↗</span>
-            <div>
-              <h3>WhatsApp</h3>
-              <p>Send your inquiry directly from the form.</p>
-            </div>
-          </div>
+  <a
+    href="https://wa.me/923332443153"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="contact-info-item agent-contact-link"
+  >
+    <img src={whatsappLogo} alt="WhatsApp" />
+    <div>
+      <h3>Adnan Tipu</h3>
+      <p>+92 333 2443153</p>
+    </div>
+  </a>
 
-          <div className="contact-info-note">
-            Demo website — replace the demo WhatsApp number
-            with your office number before going live.
-          </div>
-        </section>
+  <a
+    href="https://wa.me/923353230963"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="contact-info-item agent-contact-link"
+  >
+    <img src={whatsappLogo} alt="WhatsApp" />
+    <div>
+      <h3>Hassan Laiq</h3>
+      <p>+92 335 3230963</p>
+    </div>
+  </a>
 
+  <a
+    href="https://wa.me/923368460593"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="contact-info-item agent-contact-link"
+  >
+    <img src={whatsappLogo} alt="WhatsApp" />
+    <div>
+      <h3>Ismail</h3>
+      <p>+92 336 8460593</p>
+    </div>
+  </a>
+  <a
+  href="https://wa.me/923333027251"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="contact-info-item agent-contact-link"
+>
+  <img src={whatsappLogo} alt="WhatsApp" />
+  <div>
+    <h3>Advocate Shahid</h3>
+    <p>+92 333 3027251</p>
+  </div>
+</a>
+
+</section>
         <section className="contact-form-card">
           <h2>Send us an inquiry</h2>
           <p className="contact-form-intro">
@@ -194,31 +218,19 @@ function handleSubmit(e) {
             </div>
 
 <div className="contact-whatsapp-buttons">
-
-  <button
-    className="contact-submit contact-whatsapp-button"
-    type="submit"
-    data-whatsapp="923368460593"
-  >
-    <img src={whatsappLogo} alt="WhatsApp" />
-    <span>+92 (336) 8460593</span>
-  </button>
-
   <button
     className="contact-submit contact-whatsapp-button"
     type="submit"
     data-whatsapp="923353230963"
   >
     <img src={whatsappLogo} alt="WhatsApp" />
-    <span>+92 (335) 3230963</span>
+    <span>Continue to Whatsapp </span>
   </button>
-
 </div>
 
 <p className="contact-privacy-note">
-  Please select your relevant contact number for WhatsApp.
+Your inquiry will open in WhatsApp for you to review and send.
 </p>
-
           </form>
         </section>
       </main>

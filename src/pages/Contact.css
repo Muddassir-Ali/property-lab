@@ -454,3 +454,43 @@
 .contact-page .contact-privacy-note {
   font-weight: 800;
 }
+/* Property Agents Contact Cards */
+
+.contact-page .agent-contact-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 18px;
+  margin-top: 14px;
+  background: #ffffff;
+  border: 1px solid #e8eee9;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.contact-page .agent-contact-link:hover {
+  border-color: #20ad60;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+.contact-page .agent-contact-link img {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.contact-page .agent-contact-link h3 {
+  margin: 0 0 5px;
+  color: #176b48;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.contact-page .agent-contact-link p {
+  margin: 0;
+  color: #555;
+  font-size: 14px;
+}
