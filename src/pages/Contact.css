@@ -376,3 +376,81 @@
   position: relative;
   left: 47px;
 }
+/* WhatsApp Buttons */
+.contact-page .contact-whatsapp-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.contact-page .contact-whatsapp-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 65px;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: #20c56b;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.contact-page .contact-whatsapp-button span {
+  color: #fff;
+}
+
+.contact-page .contact-whatsapp-button:hover {
+  background: #159e52;
+}
+/* Compact WhatsApp Buttons */
+
+.contact-page .contact-whatsapp-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  margin-top: 18px;
+}
+
+.contact-page .contact-whatsapp-button {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 45px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 9px;
+  background: #19ad5b !important;
+  color: #fff !important;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.contact-page .contact-whatsapp-button img {
+  width: 19px;
+  height: 19px;
+  object-fit: contain;
+}
+
+.contact-page .contact-whatsapp-button span {
+  color: #fff !important;
+}
+
+.contact-page .contact-whatsapp-button:hover {
+  background: #128c49 !important;
+}
+.contact-page .contact-privacy-note {
+  font-weight: 800;
+}

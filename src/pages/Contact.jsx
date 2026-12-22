@@ -1,9 +1,9 @@
 import propertyLabIcon from '../assets/Final logo.png';
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import whatsappLogo from '../assets/whatsapp logo.png';
 import "./Contact.css";
 
-const DEMO_WHATSAPP = "923353230963";
 
 export default function Contact() {
   const [form, setForm] = useState({
@@ -22,23 +22,27 @@ export default function Contact() {
     }));
   }
 
-  function handleSubmit(e) {
-    e.preventDefault();
+function handleSubmit(e) {
+  e.preventDefault();
 
-    const message = [
-      "Assalam-o-Alaikum, Property Lab!",
-      "",
-      `Name: ${form.name}`,
-      `Phone: ${form.phone}`,
-      `Email: ${form.email || "Not provided"}`,
-      `Inquiry: ${form.inquiryType}`,
-      `Message: ${form.message}`,
-    ].join("\n");
+  const selectedNumber = e.nativeEvent.submitter?.dataset.whatsapp;
 
-    const url = `https://wa.me/${DEMO_WHATSAPP}?text=${encodeURIComponent(message)}`;
+  if (!selectedNumber) return;
 
-    window.open(url, "_blank", "noopener,noreferrer");
-  }
+  const message = [
+    "Assalam-o-Alaikum, Property Lab!",
+    "",
+    `Name: ${form.name}`,
+    `Phone: ${form.phone}`,
+    `Email: ${form.email || "Not provided"}`,
+    `Inquiry: ${form.inquiryType}`,
+    `Message: ${form.message}`,
+  ].join("\n");
+
+  const whatsappURL = `https://wa.me/${selectedNumber}?text=${encodeURIComponent(message)}`;
+
+  window.open(whatsappURL, "_blank", "noopener,noreferrer");
+}
 
   return (
     <div className="contact-page">
@@ -189,13 +193,32 @@ export default function Contact() {
               />
             </div>
 
-            <button className="contact-submit" type="submit">
-              Continue to WhatsApp
-            </button>
+<div className="contact-whatsapp-buttons">
 
-            <p className="contact-privacy-note">
-              Your message opens in WhatsApp for you to review and send.
-            </p>
+  <button
+    className="contact-submit contact-whatsapp-button"
+    type="submit"
+    data-whatsapp="923368460593"
+  >
+    <img src={whatsappLogo} alt="WhatsApp" />
+    <span>+92 (336) 8460593</span>
+  </button>
+
+  <button
+    className="contact-submit contact-whatsapp-button"
+    type="submit"
+    data-whatsapp="923353230963"
+  >
+    <img src={whatsappLogo} alt="WhatsApp" />
+    <span>+92 (335) 3230963</span>
+  </button>
+
+</div>
+
+<p className="contact-privacy-note">
+  Please select your relevant contact number for WhatsApp.
+</p>
+
           </form>
         </section>
       </main>
